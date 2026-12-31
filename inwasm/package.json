@@ -55,7 +55,7 @@
     "acorn-walk": "^8.3.4",
     "chokidar": "^6.0.0",
     "colorette": "^2.0.20",
-    "glob": "^14.0.6",
+    "glob": "^15.0.14",
     "minimatch": "^11.0.8",
     "wabt": "^1.0.39"
   }
